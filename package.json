@@ -1,0 +1,63 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@contentful/rich-text-react-renderer": "^15.22.11",
+    "@emailjs/browser": "^3.12.1",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "bootstrap": "^5.2.3",
+    "contentful": "^9.3.5",
+    "emailjs-com": "^3.2.0",
+    "firebase": "^12.2.1",
+    "next": "15.5.11",
+    "react": "^18.2.0",
+    "react-bootstrap": "^2.7.2",
+    "react-countup": "^6.4.2",
+    "react-dom": "^18.2.0",
+    "react-ga4": "^2.1.0",
+    "react-icons": "^4.8.0",
+    "react-intersection-observer": "^9.16.0",
+    "react-slick": "^0.31.0",
+    "react-toastify": "^9.1.2",
+    "slick-carousel": "^1.8.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "optimize-images": "node scripts/optimize-images.cjs",
+    "build": "npm run optimize-images && next build",
+    "start": "next start",
+    "test": "node -e \"console.log('No tests configured')\""
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.1",
+    "babel-jest": "^29.7.0",
+    "imagemin": "^9.0.1",
+    "imagemin-mozjpeg": "^7.0.0",
+    "imagemin-pngquant": "^5.0.1"
+  }
+}

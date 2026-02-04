@@ -1,0 +1,13 @@
+/services/web-hosting/               /                               301!
+/services/seo/                       /                               301!
+/services/web-maintenance/           /                               301!
+/services/learndash-development/     /                               301!
+/pricing/                            /                               301!
+
+/services/                           /#services                      301!
+/services/ui-ux-development/         /ui-ux-design-services/         301!
+/services/wordpress-development/     /wordpress-development-company/ 301!
+/services/web-development/           /                               301!
+
+# SPA fallback (MUST be last)
+ /*                               /index.html                       200

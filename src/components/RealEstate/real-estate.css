@@ -1,0 +1,88 @@
+.real-estate-page .banner-section .main-title,
+.real-estate-page .banner-section .main-title h1 {
+  color: var(--white-color);
+}
+
+/* key Features Section */
+
+.keyFeatures-section .main-title {
+  margin-bottom: 48px;
+}
+
+.keyFeatures-section .main-title h2 {
+  max-width: 476px;
+}
+.keyFeatures-section .keyFeatures-img {
+  padding-right: 14px;
+  height: 100%;
+}
+.keyFeatures-section .keyFeatures-img img {
+  width: 100%;
+  border-radius: 16px;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.keyFeatures-section .right-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.keyFeatures-item {
+  padding: 24px 0;
+  border-bottom: 1px solid #4b89fe4d;
+  color: var(--color-dark-gray);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.keyFeatures-block .keyFeatures-item h5 {
+  font-weight: 400;
+  color: var(--color-dark-gray);
+  width: calc(50% - 20px);
+}
+
+.keyFeatures-block .keyFeatures-item .description {
+  width: calc(50% - 20px);
+}
+
+.keyFeatures-block .keyFeatures-item .description p {
+  max-width: 448px;
+}
+
+.real-estate-page .IndustriesServe-section .main-title h2 span {
+  display: block;
+}
+
+.real-estate-page .whychoose-section {
+  padding-top: 0;
+}
+
+.real-estate-page .weserve-section .row {
+  flex-direction: row-reverse;
+}
+
+@media only screen and (max-width: 1024px) {
+  .keyFeatures-section .keyFeatures-img img {
+    height: 520px;
+  }
+  .keyFeatures-section .keyFeatures-img {
+    padding-right: 0;
+  }
+  .keyFeatures-section .main-title {
+    margin-bottom: 32px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .keyFeatures-block .keyFeatures-item h5,
+  .keyFeatures-block .keyFeatures-item .description {
+    width: 100%;
+  }
+  .keyFeatures-item {
+    padding: 16px 0;
+  }
+}

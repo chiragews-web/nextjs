@@ -1,0 +1,72 @@
+﻿[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20.19.5"
+  NPM_VERSION = "11.6.0"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+[functions]
+  directory = "netlify/functions"
+
+[build.image]
+  default = "ubuntu-jammy-22.04"
+
+# --- Redirects (ORDER MATTERS: specific first) ---
+
+[[redirects]]
+  from = "/services/*"
+  to = "/#services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/web-hosting/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/seo/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pricing/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/web-maintenance/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/learndash-development/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/ui-ux-development/*"
+  to = "/ui-ux-design-services/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/wordpress-development/*"
+  to = "/wordpress-development-company/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/web-development/*"
+  to = "/"
+  status = 301
+  force = true

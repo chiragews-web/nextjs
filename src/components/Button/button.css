@@ -1,0 +1,101 @@
+:root {
+  --primary: linear-gradient(135deg, #facdfe 0%, #d9dcfd 48%, #b5f9fa 100%);
+  --hoverprimary: linear-gradient(
+    135deg,
+    #b5f9fa 0%,
+    #d9dcfd 48%,
+    #facdfe 100%
+  );
+  --btn-color: linear-gradient(135deg, #facdfe 0%, #d9dcfd 48%, #b5f9fa 100%);
+}
+
+.btn1,
+.btn-sm {
+  font-size: 1px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.btn:hover {
+  color: #000;
+  transform: scale(105%);
+  transition: 250ms;
+}
+
+.btn--primary {
+  background: var(--primary);
+  transition: 0.4s ease all;
+}
+.btn--primary:hover {
+  background-color: #e074ea;
+}
+
+.btn--outline {
+  background: transparent;
+  color: #000;
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--btn-color);
+  transition: all 0.3s ease-out;
+}
+
+.btn--medium,
+.button {
+  position: relative;
+  padding: 12px 26px !important;
+  font-size: var(--button-font-size) !important;
+  color: var(--white-color) !important;
+  line-height: 1.58 !important;
+  font-weight: var(--font-weight-medium) !important;
+  letter-spacing: -0.32px;
+  text-align: center !important;
+  display: inline-block !important;
+  background: var(--color-dodger-blue) !important;
+  border-radius: 40px !important;
+  border: 1px solid var(--color-dodger-blue) !important;
+  transition: all 0.4s;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.15);
+}
+.button:hover {
+  background: rgba(50, 95, 236, 1) !important;
+  border-color: rgba(50, 95, 236, 1) !important;
+  color: var(--white-color) !important;
+}
+.btn--medium span {
+  position: relative;
+  z-index: 11;
+}
+.btn--medium:hover:after {
+  opacity: 1;
+}
+.button-large {
+  padding: 12px 70px !important;
+}
+.button-white {
+  background: var(--white-color) !important;
+  color: var(--body-font-color) !important;
+  border-color: var(--white-color) !important;
+}
+/* -----------Responsive code-------------- */
+@media screen and (max-width: 1150px) {
+  .btn-sm {
+    font-size: 15px;
+    display: inline-block;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .btn--medium {
+    min-width: 160px;
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 1073px) {
+  .header-btn-none {
+    display: none;
+  }
+}
